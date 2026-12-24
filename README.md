@@ -11,3 +11,6 @@
 - Writing clear // or # comments to describe intent before coding which Copilot uses as prompts generating complete functions or code blocks
 - Using either ///, /**, or “”” to begin structured comments or documentation automatically filling in descriptive documentation and corresponding code implementation
 - Providing function headers, sample usage, or input/output pairs in comments for Copilot to infer logic from context, generating code that aligns with specified patterns and desired behaviour
+- Explaining what a break point is used for in the context of debugging and what happens when a code arrives at a line that has a break point
+- Explaining the difference between step-over and step-into in the context of the debugger and why they are both useful
+- Explaining what happens when continue to a code and an instance of when this might be useful than stepping through code
