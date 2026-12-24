@@ -6,8 +6,8 @@
 - Signing in with GitHub account credentials
 - Launching a console project
 - Changing filename from main.cpp to main.c in solutions explorer
-- Plugging Beagle Board Black single board computer into computer via USB
-- Launching and inserting hostname, username, and password
+- Plugging Beagle Board Black (BBB) single board computer into computer via USB
+- Launching and inserting BBB hostname, username, and password
 - Writing clear // or # comments to describe intent before coding which Copilot uses as prompts generating complete functions or code blocks
 - Using either ///, /**, or “”” to begin structured comments or documentation automatically filling in descriptive documentation and corresponding code implementation
 - Providing function headers, sample usage, or input/output pairs in comments for Copilot to infer logic from context, generating code that aligns with specified patterns and desired behaviour
